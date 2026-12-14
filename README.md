@@ -1,22 +1,34 @@
-# Olá, bem vindo ao meu GitHub 👋
+<h1>Vitor Mozer</h1>
 
-Oi, meu nome é Vitor Mozer, moro em Diamantina, Minas Gerais. Eu sou um Desenvolvedor de Software, Graduando em Sistemas de Informação na [UFVJM](https://portal.ufvjm.edu.br/a-universidade/cursos/sin). Eu procuro sempre resolver problemas e aprender novas tecnologias.
+<p>
+  <strong>Desenvolvedor Backend</strong> · Java, Python e Go · Diamantina, MG
+</p>
 
-<!-- [EN-US](./README-en.md) -->
+<p>
+  <a href="https://www.linkedin.com/in/vitor-mozer-261976276/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:vitor.mozer27@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-333333?style=flat&logo=gmail&logoColor=white"></a>
+</p>
 
-## Linguagens, Ferramentas e Frameworks
+Desenvolvo backend há mais de 2 anos. Hoje trabalho com **Java e Spring Boot** na [PRODEMGE](https://www.prodemge.gov.br/), no sistema de fiscalização do Corpo de Bombeiros de Minas Gerais, com APIs REST, Oracle, mensageria com Kafka e testes automatizados.
 
-Aqui estão listadas Linguagens de Programação, Ferramentas e Frameworks com os quais eu tenho experiência sólida.
 
-<p align="center">
-    <a href="https://www.java.com/"><img alt="Java" src="https://skillicons.dev/icons?i=java"></a>
-    <a href="https://www.python.org/"><img alt="Python" src="https://skillicons.dev/icons?i=python"></a>
-    <a href="https://kotlinlang.org/"><img alt="Kotlin" src="https://skillicons.dev/icons?i=kotlin"></a>
-    <br>
-    <a href="https://spring.io/"><img alt="Spring" src="https://skillicons.dev/icons?i=spring"></a>
-    <a href="https://www.mysql.com/"><img alt="MySQL" src="https://skillicons.dev/icons?i=mysql"></a>
-    <a href="https://www.postgresql.org/"><img alt="postgres" src="https://skillicons.dev/icons?i=postgres"></a>
-    <a href="https://git-scm.com/"><img alt="Git" src="https://skillicons.dev/icons?i=git"></a>
-    <a href="https://github.com/VitorMozer9"><img alt="GitHub" src="https://skillicons.dev/icons?i=github"></a>
-    <a href="https://www.latex-project.org/"><img alt="LaTeX" src="https://skillicons.dev/icons?i=latex"></a>
+Graduando em Sistemas de Informação na [UFVJM](https://portal.ufvjm.edu.br/a-universidade/cursos/sin) (previsão: 07/2027).
+
+## Projetos em destaque
+
+**[Sistema distribuído de gestão de monografias](https://github.com/VitorMozer9/thesis-management-backend)** · Python, Kafka, Redis, PostgreSQL\
+Cinco microsserviços com banco próprio, eventos via Kafka com transactional outbox, locks distribuídos e rate limiting no Redis, e autenticação JWT RS256 com controle de acesso por papéis.
+
+**[Faturamento e estoque](https://github.com/VitorMozer9/invoice-management-system)** · Go, Docker\
+Dois microsserviços que reservam estoque entre si ao fechar uma nota, com timeouts, tratamento de falhas, request ID e graceful shutdown.
+
+**[Gestão de vagas](https://github.com/VitorMozer9/vacancy-management-system)** · Java, Spring Boot, PostgreSQL\
+API com autenticação via Spring Security, Spring Data JPA e Docker.
+
+## Stack
+
+<p>
+  <img alt="Linguagens e frameworks" src="https://skillicons.dev/icons?i=java,spring,py,django,go">
+  <br>
+  <img alt="Bancos e mensageria" src="https://skillicons.dev/icons?i=postgres,redis,kafka,docker,git">
 </p>
